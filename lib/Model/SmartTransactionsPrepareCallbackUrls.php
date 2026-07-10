@@ -7,7 +7,7 @@ use \ArrayAccess;
 /**
  * SmartTransactionsPrepareCallbackUrls
  *
- * @description Return URLs for external payment authorization.  _Note: Please don&#x27;t mix them up with the return URLs for Smart Checkout. These here are intended for custom checkout implementations to catch the user when he returns from 3-D Secure, PayPal, Sofort, and the like._
+ * @description Return URLs for external payment authorization.  _Note: Please don&#x27;t mix them up with the return URLs for Smart Checkout. These here are intended for custom checkout implementations to catch the user when he returns from 3-D Secure, PayPal, Pay by Bank, and the like._
  * @package  Secuconnect\Client
  * @implements ArrayAccess<string, mixed>
  */

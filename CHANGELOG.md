@@ -18,6 +18,19 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Removed
 
+## [0.11.0] - 2026-07-10
+[0.11.0]:https://github.com/secuconnect/secuconnect-php-sdk/compare/0.10.0...0.11.0
+
+- *new element*: `documents` and `id` in `SecupayPayoutWithoutCustomerResponse`
+
+### Changed
+- `Api.SmartTransactionsApi`
+- `Model.PaymentContext`
+- `Model.SmartTransactionsPaymentLinks`
+- `Model.SmartTransactionsPrepareCallbackUrls`
+- `Model.SmartTransactionsProductModel`
+
+
 ## [0.10.0] - 2026-05-04
 [0.10.0]:https://github.com/secuconnect/secuconnect-php-sdk/compare/0.9.0...0.10.0
 

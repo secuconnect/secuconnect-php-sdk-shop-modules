@@ -5,7 +5,7 @@ namespace Secuconnect\Client\Model;
 /**
  * PaymentTransactionsProductModelBasket
  *
- * @description Transaction Basket Items
+ * @description Basket items or sub-baskets
  * @package  Secuconnect\Client
  */
 class PaymentTransactionsProductModelBasket extends PaymentTransactionsProductModelSubBasket

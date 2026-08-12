@@ -7,7 +7,7 @@ use \ArrayAccess;
 /**
  * PaymentTransactionsProductModelSubBasket
  *
- * @description Transaction Basket Items
+ * @description Basket items
  * @package  Secuconnect\Client
  * @implements ArrayAccess<string, mixed>
  */

@@ -18,6 +18,19 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Removed
 
+## [0.13.0] - 2026-09-01
+[0.13.0]:https://github.com/secuconnect/secuconnect-php-sdk/compare/0.12.0...0.13.0
+
+- *changed response*: from `array` to `PaymentCustomersProductModel` in `Payment/Customers/paymentCustomersIdDelete`
+- *changed response*: from `array` to `PaymentContainersProductModel` in `Payment/Containers/paymentContainersIdDelete`
+- *changed response*: from `resultBoolean` to `PaymentContainersProductModel` in `Payment/Containers/archiveContainer`
+- *changed element requirement*: from `required` to `optional` in `GetAvailablePaymentMethodsDTO`
+- *changed element type*: `id` changed from `PCI_ID` to `ObjectId` in `SecupayPayoutWithoutCustomerResponse`
+
+### Changed
+- `Model.GetAvailablePaymentMethodsDTO`
+
+
 ## [0.12.0] - 2026-08-12
 [0.12.0]:https://github.com/secuconnect/secuconnect-php-sdk/compare/0.11.0...0.12.0
 

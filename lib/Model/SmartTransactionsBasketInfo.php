@@ -7,7 +7,7 @@ use \ArrayAccess;
 /**
  * SmartTransactionsBasketInfo
  *
- * @description Basket information
+ * @description Basket totals
  * @package  Secuconnect\Client
  * @implements ArrayAccess<string, mixed>
  */

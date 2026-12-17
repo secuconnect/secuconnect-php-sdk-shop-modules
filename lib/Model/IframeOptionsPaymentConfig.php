@@ -7,6 +7,7 @@ use \ArrayAccess;
 /**
  * IframeOptionsPaymentConfig
  *
+ * @description Parameters for payment integration
  * @package  Secuconnect\Client
  * @implements ArrayAccess<string, mixed>
  */

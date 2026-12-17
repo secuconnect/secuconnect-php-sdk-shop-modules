@@ -18,6 +18,25 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Removed
 
+## [0.14.0] - 2026-12-17
+[0.14.0]:https://github.com/secuconnect/secuconnect-php-sdk/compare/0.13.0...0.14.0
+
+### Changed
+- `Model.ApplepayPaymentConfig`
+- `Model.GooglepayPaymentConfig`
+- `Model.IframeOptions`
+- `Model.IframeOptionsPaymentConfig`
+- `Model.PaymentTransactionsProductModel`
+- `Model.PaymentTransactionsProductModelBasket`
+- `Model.PaymentTransactionsProductModelSubBasket`
+- `Model.SecupayBaseBasketItem`
+- `Model.SecupayTransactionProductModel`
+- `Model.SmartTransactionsBasket`
+- `Model.SmartTransactionsBasketInfo`
+- `Model.SmartTransactionsBasketProduct`
+- `Model.SmartTransactionsSubBasketProduct`
+
+
 ## [0.13.0] - 2026-09-01
 [0.13.0]:https://github.com/secuconnect/secuconnect-php-sdk/compare/0.12.0...0.13.0
 

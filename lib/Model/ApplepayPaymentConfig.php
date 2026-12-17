@@ -7,7 +7,7 @@ use \ArrayAccess;
 /**
  * ApplepayPaymentConfig
  *
- * @description ApplepayPaymentConfig
+ * @description Parameters for Apple Pay™  We will provide you with the required values during the onboarding process. You can also manage this on your website without calling this endpoint.
  * @package  Secuconnect\Client
  * @implements ArrayAccess<string, mixed>
  */
@@ -163,7 +163,7 @@ class ApplepayPaymentConfig implements ModelInterface, ArrayAccess
 
     /**
      * Sets label
-     * @param string $label label
+     * @param string $label Merchant name from contract e. g. \"Musterfirma GmbH\"
      * @return $this
      */
     public function setLabel($label)
@@ -184,7 +184,7 @@ class ApplepayPaymentConfig implements ModelInterface, ArrayAccess
 
     /**
      * Sets supported_networks
-     * @param string[] $supported_networks supported_networks
+     * @param string[] $supported_networks Supported card networks:  - `\"masterCard\"` - `\"visa\"` - `\"maestro\"` - `\"vPay\"`
      * @return $this
      */
     public function setSupportedNetworks($supported_networks)
@@ -205,7 +205,7 @@ class ApplepayPaymentConfig implements ModelInterface, ArrayAccess
 
     /**
      * Sets merchant_capabilities
-     * @param string[] $merchant_capabilities merchant_capabilities
+     * @param string[] $merchant_capabilities Supported capabilities:  - `\"supports3DS\"`  If you cannot process the 3DS flow, you must not pass on `\"supports3DS\"` to Apple Pay™.
      * @return $this
      */
     public function setMerchantCapabilities($merchant_capabilities)
